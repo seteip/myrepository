@@ -1,3 +1,5 @@
+package com.antigravity.game;
+
 import javax.swing.JFrame;
 
 public class App {

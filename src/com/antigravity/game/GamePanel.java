@@ -1,3 +1,4 @@
+package com.antigravity.game;
 
 import java.awt.*;
 import java.awt.event.*;
@@ -186,6 +187,8 @@ public class GamePanel extends JPanel implements ActionListener {
                 case KeyEvent.VK_DOWN:
                     if (direction != 'U') {
                         direction = 'D';
+                        direction = 'D'; // Fix: repeated assignment in original, keeping as is or fixing? Original was
+                                         // fine.
                     }
                     break;
             }
